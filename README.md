@@ -3,7 +3,7 @@
 **Tech Lead with 19 years of commercial software development experience.** I build production-grade systems — from a from-scratch database engine to LLM infrastructure — and help traditional development teams integrate advanced AI practices.
 
 ---
- 
+
 ### 🚀 Featured Projects
 
 | Project | Description | Stack |
@@ -19,7 +19,41 @@
 
 ---
 
-### 🛠️ Core Focus & Tech Stack
+### 🤖 AI-First Development
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG_Pipelines-FF6F00?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/Multi_Agent_Systems-7B1FA2?style=for-the-badge)
+![Guardrails](https://img.shields.io/badge/LLM_Security-Guardrails_%2F_PII-CC2B24?style=for-the-badge)
+![OpenTelemetry](https://img.shields.io/badge/LLM_Observability-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)
+
+### 🗄️ Database Engineering
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+![MinIO](https://img.shields.io/badge/MinIO_%2F_S3-C72E49?style=for-the-badge&logo=minio&logoColor=white)
+![Hybrid Search](https://img.shields.io/badge/Hybrid_Search_BM25_%2B_Vector-00838F?style=for-the-badge)
+![DB Internals](https://img.shields.io/badge/MVCC_%2F_WAL_%2F_B--tree_%2F_SSI-455A64?style=for-the-badge)
+
+### 🛠️ Languages & Backend
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java_21-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+### 🧠 Core Focus
 
 * **AI & LLM Infrastructure**: LangGraph, LangChain, RAG pipelines, MCP tooling, LLM security (guardrails, PII, prompt injection), observability (OpenTelemetry), multi-agent systems
 * **Backend & Systems**: Python, Java 21, Go, Rust, FastAPI
@@ -37,8 +71,14 @@ Currently open to Tech Lead / AI integration roles — helping established teams
 
 ### 📬 Connect With Me
 
-* 📧 **Email**: krot1113@yandex.ru
-* 🐙 **GitHub**: [github.com/Reider85](https://github.com/Reider85)
+<p align="center">
+  <a href="mailto:krot1113@yandex.ru" target="_blank">
+    <img src="https://img.shields.io/badge/Email-krot1113%40yandex.ru-FC3F1D?style=for-the-badge&logo=yandex&logoColor=white">
+  </a>
+  <a href="https://github.com/Reider85" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Reider85-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
 
 ---
 
@@ -48,4 +88,9 @@ Currently open to Tech Lead / AI integration roles — helping established teams
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Reider85"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Reider85"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Reider85"/>
 </p>
